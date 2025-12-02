@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Ru ↔ En Bot",
+  "description": "A Telegram-styled chat interface powered by Gemini that automatically translates between Russian and English.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
